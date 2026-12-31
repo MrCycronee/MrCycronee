@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="324" height="73" viewBox="0 0 324 73">
+  <title>Beiträge 2026 · Öffentl. Repos · Hauptsprache</title>
+  <rect x=".5" y=".5" width="323" height="72" rx="9" fill="#101620" stroke="#303b4b"/>
+  <path d="M108 14v45m108-45v45" stroke="#2d3747"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(54 0)">
+      <text y="33" fill="#79b8ff" font-size="21" font-weight="650">62</text>
+      <text y="54" fill="#bac8d9" font-size="12">Beiträge 2026</text>
+    </g>
+    <g transform="translate(162 0)">
+      <text y="33" fill="#79b8ff" font-size="21" font-weight="650">4</text>
+      <text y="54" fill="#bac8d9" font-size="12">Öffentl. Repos</text>
+    </g>
+    <g transform="translate(270 0)">
+      <text y="33" fill="#79b8ff" font-size="21" font-weight="650">Lua</text>
+      <text y="54" fill="#bac8d9" font-size="12">Hauptsprache</text>
+    </g>
+  </g>
+</svg>

@@ -1,123 +1,41 @@
 <div align="center">
-  <a href="README.md">
-    <img src="https://img.shields.io/badge/Switch%20to%20Deutsch%20🌐-FFFFFF?style=for-the-badge&labelColor=000000" height="28" />
-  </a>
+  <img src="assets/header.svg" width="450" alt="MrCycrone · FiveM Developer · Lua Scripting · NUI · Discord Bots · Backend" /><br />
+  <img src="assets/stack.svg" width="344" alt="FiveM · Lua · ESX · Discord" />
+  <p><sub><a href="README.md">Deutsch</a> &nbsp; · &nbsp; <b>English</b></sub></p>
+  <h3>👋 Hey, I’m MrCycrone</h3>
+  <p><b>FiveM developer from Germany</b><br />I write Lua scripts for ESX, design NUI interfaces and build Discord bots.</p>
+  <p><sub>I want my code to run reliably in game and still be easy to read six months from now.</sub></p>
 </div>
 
-<br>
+### 📦 Projects
 
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=FFFFFF&center=true&vCenter=true&width=700&height=55&lines=FiveM+Developer+%7C+Lua+Scripting;Discord+Bot+Development;Scalable+%26+Optimized+Systems;Always+Building.+Always+Learning." />
-  </a>
-</div>
-
-<br>
-
-
-<div align="center">
-  <img src="https://img.shields.io/badge/FIVEM%20%7C%20LUA-FFFFFF?style=for-the-badge&logo=lua&logoColor=FFFFFF&labelColor=000000" height="30" />
+<p align="center">
+  <a href="https://github.com/MrCycronee/ego_shooting"><img src="assets/ego-en.svg" width="320" alt="ego_shooting · FiveM · Lua · ESX – Drawing a weapon switches the camera to first-person view." /></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/DISCORD%20BOTS-FFFFFF?style=for-the-badge&logo=discord&logoColor=FFFFFF&labelColor=000000" height="30" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/BACKEND%20ARCHITECTURE-FFFFFF?style=for-the-badge&logo=serverless&logoColor=FFFFFF&labelColor=000000" height="30" />
-</div>
+  <a href="https://github.com/MrCycronee/GlasLeiste"><img src="assets/glass-en.svg" width="320" alt="GlasLeiste · Windows 11 · Spotify – A translucent taskbar and a Spotify player for Windows 11." /></a>
+</p>
 
-<br>
+### 📊 GitHub
 
-<div align="center">
-  <img src="https://img.shields.io/badge/PROFILE%20VIEWS-535-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=000000" height="32" />
-</div>
+<p align="center">
+  <a href="https://github.com/MrCycronee?tab=overview"><picture>
+    <source media="(max-width: 580px)" srcset="assets/github-small-en.svg" />
+    <img src="assets/github-en.svg" width="650" alt="62 contributions in 2026 · 4 public repositories · Top language Lua" />
+  </picture></a><br />
+  <sub>As of Dec 31, 2026 &nbsp; · &nbsp; <a href="https://github.com/MrCycronee?tab=overview">Recent contributions</a> &nbsp; · &nbsp; <a href="https://github.com/MrCycronee?tab=repositories">All repos</a></sub>
+</p>
 
-<br><br>
+### 🧰 Tools & languages
 
----
+<p align="center">
+  <img src="assets/tools.svg" width="650" alt="Lua, JavaScript, TypeScript, Python, C#, C++, HTML, CSS, MySQL, Discord, GitHub, VS Code, Cloudflare" />
+</p>
 
-## <span style="color:#FFFFFF;">🧑‍💻 About Me</span>
-
-<br>
-
-```lua
-local MrCycronee = {
-  role       = "FiveM Developer",
-  location   = "Germany 🇩🇪",
-  focus      = { "Lua Scripting", "NUI", "Databases" },
-  bots       = { "Discord.js", "Automation" },
-  principle  = "Code must not only function — it must be maintainable, efficient and optimized."
-}
-```
-
-<br>
+### 💬 Discord
 
 <div align="center">
-
-🎮 &nbsp;**Core Competence** — FiveM Scripts, Lua, NUI, Databases  
-🤖 &nbsp;**Automation** — Discord Bots for server management  
-📐 &nbsp;**Architecture** — Scalable backend systems  
-🚀 &nbsp;**Mindset** — Continuously improving & growing  
-
-</div>
-
-<br><br>
-
----
-
-## <span style="color:#FFFFFF;">🛠️ Tech Stack & Tools</span>
-
-<br>
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=lua,js,ts,py,cs,cpp,java,c,discord,github,vscode,cloudflare&perline=6&theme=dark" width="50%" />
-  </a>
-</div>
-
-<br><br>
-
----
-
-## <span style="color:#FFFFFF;">📊 GitHub Stats</span>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrCycronee&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=CCCCCC&rank_icon=github" width="48%" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrCycronee&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC&langs_count=8" width="40%" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=MrCycronee&hide_border=true&background=0D1117&stroke=FFFFFF&ring=FFFFFF&fire=FF6600&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=888888" width="55%" />
-</div>
-
-<br><br>
-
----
-
-## <span style="color:#FFFFFF;">🌐 Contact & Community</span>
-
-<br>
-
-<div align="center">
-  <a href="https://discord.gg/DNEfAmV9AS" target="_blank">
-    <img src="https://img.shields.io/badge/JOIN%20DISCORD%20COMMUNITY-000000?style=for-the-badge&logo=discord&logoColor=FFFFFF&labelColor=5865F2" height="48" width="420" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <sub style="color:#FFFFFF;">
-    Thanks for stopping by — feel free to explore my projects.<br>
-    ⭐ <strong>Drop a star if you find something useful.</strong>
-  </sub>
-</div>
-
-<br>
-
-<div align="center">
-  <sub style="color:#FFFFFF;">Last Updated: © 2026-03-14</sub>
+  <p><a href="https://discord.com/users/571389054751604737"><img src="assets/badges.svg" width="324" alt="Nitro Platinum, Server Boost, Sensation, Maverick, Ironclad, Sequoia, HypeSquad Balance, Quest, Last Meadow, Orbs" /></a></p>
+  <p><a href="https://discord.gg/DNEfAmV9AS"><img src="assets/discord-en.svg" alt="Join the Discord community" /></a></p>
+  <p><a href="https://discord.com/users/571389054751604737">My Discord profile</a> &nbsp; · &nbsp; <a href="https://lanyard.cnrad.dev/api/571389054751604737?theme=dark&amp;bg=0d1117&amp;borderRadius=10px&amp;animated=true&amp;hideBadges=true">Live status</a></p>
+  <sub>© 2026 MrCycronee</sub>
 </div>
